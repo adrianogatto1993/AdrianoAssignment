@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yvLPAuiexPk=",
+  "success": true,
+  "projectFilePath": "C:\\Work\\Adriano\\AdrianoAssignment\\AdrianoAssignment.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\adria\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\exceldatareader\\3.8.0\\exceldatareader.3.8.0.nupkg.sha512"
+  ],
+  "logs": []
+}

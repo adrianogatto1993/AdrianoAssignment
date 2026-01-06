@@ -1,0 +1,20 @@
+
+Categorie         Groepering                                # Records # Beroepen # Rec.typen # Geotypen                 
+----------------- ---------------------------------------- ---------- ---------- ----------- ----------                 
+01 - Totalen      Peildatum: 2017-03-07 (#       200)          176324       2555           3          4                 
+02 - Recordtype   Ervaringsberoep                               69874       2433           1          4                 
+02 - Recordtype   Wensberoep                                    44089       2151           1          4                 
+02 - Recordtype   Vacature                                      62361       1738           1          1                 
+03 - Geotype      Postcode                                      96393       1741           3          1                 
+03 - Geotype      Gemeente                                      52312       1195           2          1                 
+03 - Geotype      Provincie                                     23035       1895           2          1                 
+03 - Geotype      Landelijk                                      4584       2458           2          1                 
+04 - Rec-/Geotype Ervaringsberoep-Postcode                      21596        189           1          1                 
+04 - Rec-/Geotype Ervaringsberoep-Gemeente                      32513       1169           1          1                 
+04 - Rec-/Geotype Ervaringsberoep-Provincie                     13332       1875           1          1                 
+04 - Rec-/Geotype Ervaringsberoep-Landelijk                      2433       2433           1          1                 
+04 - Rec-/Geotype Wensberoep-Postcode                           12436        114           1          1                 
+04 - Rec-/Geotype Wensberoep-Gemeente                           19799        859           1          1                 
+04 - Rec-/Geotype Wensberoep-Provincie                           9703       1520           1          1                 
+04 - Rec-/Geotype Wensberoep-Landelijk                           2151       2151           1          1                 
+04 - Rec-/Geotype Vacature-Postcode                             62361       1738           1          1                 
